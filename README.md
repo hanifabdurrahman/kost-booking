@@ -1,61 +1,159 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🏠 Ngekos - Marketplace Kos Premium Terpercaya
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+[![Laravel Version](https://img.shields.io/badge/Laravel-12.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
+[![PHP Version](https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://php.net)
+[![Tailwind CSS Version](https://img.shields.io/badge/Tailwind_CSS-v4.0-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+[![Filament Admin](https://img.shields.io/badge/Filament-v4.0-E11D48?style=for-the-badge&logo=laravel&logoColor=white)](https://filamentphp.com)
+[![Payment Gateway](https://img.shields.io/badge/Payment-Midtrans-003B87?style=for-the-badge&logo=credit-card&logoColor=white)](https://midtrans.com)
 
-## About Laravel
+**Ngekos** (Kost Booking) adalah platform marketplace modern berbasis web untuk pencarian dan pemesanan kos premium. Dirancang secara responsif dengan desain antarmuka (*UI*) modern menggunakan **Glassmorphism**, antarmuka ramah pengguna (*user-friendly*), serta dioptimalkan untuk perangkat seluler (*mobile-first*) menggunakan *native horizontal snap slider*.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## ✨ Fitur Utama
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+### 👤 Sisi Pengguna (Customer Front-End)
+* 🔍 **Pencarian & Filter Interaktif:** Cari kos idaman berdasarkan kota, kategori (Putra, Putri, Campur), kapasitas kamar, dan harga sewa bulanan.
+* 📍 **Navigasi Kota & Kategori Populer:** Temukan kos berdasarkan kota-kota terpopuler dengan layout kartu estetik.
+* 💳 **Integrasi Midtrans Payment Gateway:** Pembayaran reservasi kos secara instan, otomatis, dan aman menggunakan berbagai metode pembayaran (E-Wallet, Transfer Bank, dll).
+* 📱 **Mobile-First UX / Swiper List:** Transisi geser horizontal menggunakan *native snap-scroll CSS* pada section Kota Populer, Tipe Kos, dan Kos Populer untuk kenyamanan akses melalui ponsel.
+* 🧾 **Cek Status Booking:** Pengguna dapat melacak status pemesanan kos mereka kapan saja hanya dengan memasukkan Kode Booking (Booking ID), email, dan nomor telepon.
+* 💬 **Ulasan & Testimoni:** Bagian ulasan pelanggan yang interaktif dan modern.
 
-## Learning Laravel
+### ⚙️ Sisi Admin (Filament v4 Admin Panel)
+* 📊 **Dashboard Analytics:** Pantau statistik pemesanan, pendapatan, dan jumlah properti kos secara *real-time*.
+* 🏢 **Manajemen Kos (Boarding Houses):** Pengelolaan detail kos, fasilitas (*bonuses*), dan galeri foto.
+* 🛏️ **Manajemen Kamar (Rooms):** Pengaturan tipe kamar, ketersediaan kapasitas, harga sewa bulanan, dan foto detail kamar.
+* 🗺️ **Manajemen Kota & Kategori:** Menambahkan atau memperbarui data wilayah kota dan kategori klasifikasi kos.
+* 💸 **Manajemen Transaksi:** Validasi pemesanan kos, pelacakan pembayaran, dan pembaruan status transaksi.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+---
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+## 🛠️ Tech Stack
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+* **Back-End Framework:** Laravel 12.x
+* **Language:** PHP 8.2+
+* **Front-End Styling:** Tailwind CSS v4.0 (dengan integrasi JIT CDN untuk performa render cepat)
+* **Build System:** Vite
+* **Database:** MySQL / PostgreSQL / SQLite
+* **Payment Gateway:** Midtrans-PHP SDK
+* **Admin Dashboard Panel:** Filament v4
 
-## Laravel Sponsors
+---
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## 🚀 Panduan Instalasi & Penggunaan
 
-### Premium Partners
+Ikuti langkah-langkah di bawah ini untuk menjalankan project **Ngekos** di lokal komputer Anda.
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+### 1. Prasyarat (Prerequisites)
+Pastikan Anda sudah menginstal alat-alat berikut di perangkat Anda:
+* PHP >= 8.2
+* Composer
+* Node.js & NPM
+* Database Server (seperti Laragon, XAMPP, MySQL, atau SQLite)
 
-## Contributing
+### 2. Kloning Repositori
+Kloning repositori ini ke dalam direktori lokal Anda:
+```bash
+git clone https://github.com/hanifabdurrahman/kost-booking.git
+cd kost-booking
+```
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### 3. Instalasi Dependensi PHP
+Instal seluruh package PHP yang dibutuhkan menggunakan Composer:
+```bash
+composer install
+```
 
-## Code of Conduct
+### 4. Instalasi Dependensi Front-End
+Instal package JavaScript untuk aset antarmuka:
+```bash
+npm install
+```
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### 5. Konfigurasi Environment File
+Salin file `.env.example` menjadi `.env`:
+```bash
+cp .env.example .env
+```
+Buka file `.env` yang baru dibuat dan sesuaikan konfigurasi database Anda:
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=db_ngekos
+DB_USERNAME=root
+DB_PASSWORD=
+```
+Jangan lupa untuk memasukkan kredensial **Midtrans** Anda jika ingin menguji pembayaran:
+```env
+MIDTRANS_SERVER_KEY=your-midtrans-server-key
+MIDTRANS_CLIENT_KEY=your-midtrans-client-key
+MIDTRANS_IS_PRODUCTION=false
+MIDTRANS_IS_SANITIZED=true
+MIDTRANS_IS_3DS=true
+```
 
-## Security Vulnerabilities
+### 6. Generate Application Key
+Jalankan perintah berikut untuk meng-generate key enkripsi aplikasi Laravel Anda:
+```bash
+php artisan key:generate
+```
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### 7. Migrasi Database & Seeding
+Jalankan migrasi tabel beserta data dummy awal (*seed*):
+```bash
+php artisan migrate --seed
+```
 
-## License
+### 8. Link Storage
+Buat link direktori penyimpanan berkas publik (untuk upload foto kos & kamar):
+```bash
+php artisan storage:link
+```
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+### 9. Jalankan Aplikasi
+Jalankan dev server PHP dan Vite secara bersamaan menggunakan utilitas Composer run dev:
+```bash
+composer dev
+```
+Atau jalankan secara terpisah:
+```bash
+# Terminal 1 - Laravel Server
+php artisan serve
+
+# Terminal 2 - Asset compiler
+npm run dev
+```
+
+Aplikasi Anda sekarang dapat diakses secara lokal melalui tautan: `http://127.0.0.1:8000`
+
+---
+
+## 📂 Struktur Database Utama
+
+Proyek ini dibangun dengan relasi database terstruktur untuk performa yang optimal:
+
+```mermaid
+erDiagram
+    CITY ||--o{ BOARDING_HOUSE : "has"
+    CATEGORY ||--o{ BOARDING_HOUSE : "categorizes"
+    BOARDING_HOUSE ||--o{ ROOM : "contains"
+    BOARDING_HOUSE ||--o{ BONUS : "features"
+    BOARDING_HOUSE ||--o{ TESTIMONIAL : "receives"
+    ROOM ||--o{ ROOM_IMAGE : "displays"
+    ROOM ||--o{ TRANSACTION : "booked_in"
+```
+
+* **City:** Menyimpan lokasi kota (Jakarta, Bandung, Yogyakarta, dll).
+* **Category:** Klasifikasi kos (Putra, Putri, Campur).
+* **BoardingHouse:** Properti kos utama, memiliki nama, thumbnail, deskripsi, alamat, dan terhubung ke Kota & Kategori.
+* **Room:** Menyimpan data jenis kamar kos, harga sewa per bulan, kapasitas total, dan ketersediaan.
+* **Bonus:** Fasilitas tambahan penunjang kos yang dikelola admin.
+* **Transaction:** Menyimpan pemesanan penyewaan kos yang dilakukan oleh pelanggan beserta status pembayaran dari Midtrans.
+
+---
+
+## 📄 Lisensi
+
+Aplikasi ini bersifat open-source dan berada di bawah lisensi [MIT License](LICENSE).

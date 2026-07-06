@@ -111,6 +111,13 @@
             transform: translateY(-4px);
             box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.05);
         }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
         ::-webkit-scrollbar {
             width: 8px;
         }
