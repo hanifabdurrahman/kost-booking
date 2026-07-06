@@ -6,38 +6,40 @@
 [![Filament Admin](https://img.shields.io/badge/Filament-v4.0-E11D48?style=for-the-badge&logo=laravel&logoColor=white)](https://filamentphp.com)
 [![Payment Gateway](https://img.shields.io/badge/Payment-Midtrans-003B87?style=for-the-badge&logo=credit-card&logoColor=white)](https://midtrans.com)
 
-**Ngekos** (Kost Booking) adalah platform marketplace modern berbasis web untuk pencarian dan pemesanan kos premium. Dirancang secara responsif dengan desain antarmuka (*UI*) modern menggunakan **Glassmorphism**, antarmuka ramah pengguna (*user-friendly*), serta dioptimalkan untuk perangkat seluler (*mobile-first*) menggunakan *native horizontal snap slider*.
+**Ngekos** (Kost Booking) adalah platform marketplace modern berbasis web untuk pencarian dan pemesanan kos premium. Dirancang secara responsif dengan desain antarmuka (_UI_) modern menggunakan **Glassmorphism**, antarmuka ramah pengguna (_user-friendly_), serta dioptimalkan untuk perangkat seluler (_mobile-first_) menggunakan _native horizontal snap slider_.
 
 ---
 
-## ✨ Fitur Utama
+## Fitur Utama
 
-### 👤 Sisi Pengguna (Customer Front-End)
-* 🔍 **Pencarian & Filter Interaktif:** Cari kos idaman berdasarkan kota, kategori (Putra, Putri, Campur), kapasitas kamar, dan harga sewa bulanan.
-* 📍 **Navigasi Kota & Kategori Populer:** Temukan kos berdasarkan kota-kota terpopuler dengan layout kartu estetik.
-* 💳 **Integrasi Midtrans Payment Gateway:** Pembayaran reservasi kos secara instan, otomatis, dan aman menggunakan berbagai metode pembayaran (E-Wallet, Transfer Bank, dll).
-* 📱 **Mobile-First UX / Swiper List:** Transisi geser horizontal menggunakan *native snap-scroll CSS* pada section Kota Populer, Tipe Kos, dan Kos Populer untuk kenyamanan akses melalui ponsel.
-* 🧾 **Cek Status Booking:** Pengguna dapat melacak status pemesanan kos mereka kapan saja hanya dengan memasukkan Kode Booking (Booking ID), email, dan nomor telepon.
-* 💬 **Ulasan & Testimoni:** Bagian ulasan pelanggan yang interaktif dan modern.
+### Sisi Pengguna (Customer Front-End)
+
+- **Pencarian & Filter Interaktif:** Cari kos idaman berdasarkan kota, kategori (Putra, Putri, Campur), kapasitas kamar, dan harga sewa bulanan.
+- **Navigasi Kota & Kategori Populer:** Temukan kos berdasarkan kota-kota terpopuler dengan layout kartu estetik.
+- **Integrasi Midtrans Payment Gateway:** Pembayaran reservasi kos secara instan, otomatis, dan aman menggunakan berbagai metode pembayaran (E-Wallet, Transfer Bank, dll).
+- **Mobile-First UX / Swiper List:** Transisi geser horizontal menggunakan _native snap-scroll CSS_ pada section Kota Populer, Tipe Kos, dan Kos Populer untuk kenyamanan akses melalui ponsel.
+- **Cek Status Booking:** Pengguna dapat melacak status pemesanan kos mereka kapan saja hanya dengan memasukkan Kode Booking (Booking ID), email, dan nomor telepon.
+- **Ulasan & Testimoni:** Bagian ulasan pelanggan yang interaktif dan modern.
 
 ### ⚙️ Sisi Admin (Filament v4 Admin Panel)
-* 📊 **Dashboard Analytics:** Pantau statistik pemesanan, pendapatan, dan jumlah properti kos secara *real-time*.
-* 🏢 **Manajemen Kos (Boarding Houses):** Pengelolaan detail kos, fasilitas (*bonuses*), dan galeri foto.
-* 🛏️ **Manajemen Kamar (Rooms):** Pengaturan tipe kamar, ketersediaan kapasitas, harga sewa bulanan, dan foto detail kamar.
-* 🗺️ **Manajemen Kota & Kategori:** Menambahkan atau memperbarui data wilayah kota dan kategori klasifikasi kos.
-* 💸 **Manajemen Transaksi:** Validasi pemesanan kos, pelacakan pembayaran, dan pembaruan status transaksi.
+
+- **Dashboard Analytics:** Pantau statistik pemesanan, pendapatan, dan jumlah properti kos secara _real-time_.
+- **Manajemen Kos (Boarding Houses):** Pengelolaan detail kos, fasilitas (_bonuses_), dan galeri foto.
+- **Manajemen Kamar (Rooms):** Pengaturan tipe kamar, ketersediaan kapasitas, harga sewa bulanan, dan foto detail kamar.
+- **Manajemen Kota & Kategori:** Menambahkan atau memperbarui data wilayah kota dan kategori klasifikasi kos.
+- **Manajemen Transaksi:** Validasi pemesanan kos, pelacakan pembayaran, dan pembaruan status transaksi.
 
 ---
 
 ## 🛠️ Tech Stack
 
-* **Back-End Framework:** Laravel 12.x
-* **Language:** PHP 8.2+
-* **Front-End Styling:** Tailwind CSS v4.0 (dengan integrasi JIT CDN untuk performa render cepat)
-* **Build System:** Vite
-* **Database:** MySQL / PostgreSQL / SQLite
-* **Payment Gateway:** Midtrans-PHP SDK
-* **Admin Dashboard Panel:** Filament v4
+- **Back-End Framework:** Laravel 12.x
+- **Language:** PHP 8.2+
+- **Front-End Styling:** Tailwind CSS v4.0 (dengan integrasi JIT CDN untuk performa render cepat)
+- **Build System:** Vite
+- **Database:** MySQL / PostgreSQL / SQLite
+- **Payment Gateway:** Midtrans-PHP SDK
+- **Admin Dashboard Panel:** Filament v4
 
 ---
 
@@ -46,37 +48,49 @@
 Ikuti langkah-langkah di bawah ini untuk menjalankan project **Ngekos** di lokal komputer Anda.
 
 ### 1. Prasyarat (Prerequisites)
+
 Pastikan Anda sudah menginstal alat-alat berikut di perangkat Anda:
-* PHP >= 8.2
-* Composer
-* Node.js & NPM
-* Database Server (seperti Laragon, XAMPP, MySQL, atau SQLite)
+
+- PHP >= 8.2
+- Composer
+- Node.js & NPM
+- Database Server (seperti Laragon, XAMPP, MySQL, atau SQLite)
 
 ### 2. Kloning Repositori
+
 Kloning repositori ini ke dalam direktori lokal Anda:
+
 ```bash
 git clone https://github.com/hanifabdurrahman/kost-booking.git
 cd kost-booking
 ```
 
 ### 3. Instalasi Dependensi PHP
+
 Instal seluruh package PHP yang dibutuhkan menggunakan Composer:
+
 ```bash
 composer install
 ```
 
 ### 4. Instalasi Dependensi Front-End
+
 Instal package JavaScript untuk aset antarmuka:
+
 ```bash
 npm install
 ```
 
 ### 5. Konfigurasi Environment File
+
 Salin file `.env.example` menjadi `.env`:
+
 ```bash
 cp .env.example .env
 ```
+
 Buka file `.env` yang baru dibuat dan sesuaikan konfigurasi database Anda:
+
 ```env
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
@@ -85,7 +99,9 @@ DB_DATABASE=db_ngekos
 DB_USERNAME=root
 DB_PASSWORD=
 ```
+
 Jangan lupa untuk memasukkan kredensial **Midtrans** Anda jika ingin menguji pembayaran:
+
 ```env
 MIDTRANS_SERVER_KEY=your-midtrans-server-key
 MIDTRANS_CLIENT_KEY=your-midtrans-client-key
@@ -95,29 +111,39 @@ MIDTRANS_IS_3DS=true
 ```
 
 ### 6. Generate Application Key
+
 Jalankan perintah berikut untuk meng-generate key enkripsi aplikasi Laravel Anda:
+
 ```bash
 php artisan key:generate
 ```
 
 ### 7. Migrasi Database & Seeding
-Jalankan migrasi tabel beserta data dummy awal (*seed*):
+
+Jalankan migrasi tabel beserta data dummy awal (_seed_):
+
 ```bash
 php artisan migrate --seed
 ```
 
 ### 8. Link Storage
+
 Buat link direktori penyimpanan berkas publik (untuk upload foto kos & kamar):
+
 ```bash
 php artisan storage:link
 ```
 
 ### 9. Jalankan Aplikasi
+
 Jalankan dev server PHP dan Vite secara bersamaan menggunakan utilitas Composer run dev:
+
 ```bash
 composer dev
 ```
+
 Atau jalankan secara terpisah:
+
 ```bash
 # Terminal 1 - Laravel Server
 php artisan serve
@@ -145,12 +171,12 @@ erDiagram
     ROOM ||--o{ TRANSACTION : "booked_in"
 ```
 
-* **City:** Menyimpan lokasi kota (Jakarta, Bandung, Yogyakarta, dll).
-* **Category:** Klasifikasi kos (Putra, Putri, Campur).
-* **BoardingHouse:** Properti kos utama, memiliki nama, thumbnail, deskripsi, alamat, dan terhubung ke Kota & Kategori.
-* **Room:** Menyimpan data jenis kamar kos, harga sewa per bulan, kapasitas total, dan ketersediaan.
-* **Bonus:** Fasilitas tambahan penunjang kos yang dikelola admin.
-* **Transaction:** Menyimpan pemesanan penyewaan kos yang dilakukan oleh pelanggan beserta status pembayaran dari Midtrans.
+- **City:** Menyimpan lokasi kota (Jakarta, Bandung, Yogyakarta, dll).
+- **Category:** Klasifikasi kos (Putra, Putri, Campur).
+- **BoardingHouse:** Properti kos utama, memiliki nama, thumbnail, deskripsi, alamat, dan terhubung ke Kota & Kategori.
+- **Room:** Menyimpan data jenis kamar kos, harga sewa per bulan, kapasitas total, dan ketersediaan.
+- **Bonus:** Fasilitas tambahan penunjang kos yang dikelola admin.
+- **Transaction:** Menyimpan pemesanan penyewaan kos yang dilakukan oleh pelanggan beserta status pembayaran dari Midtrans.
 
 ---
 
