@@ -6,7 +6,7 @@
 [![Filament Admin](https://img.shields.io/badge/Filament-v4.0-E11D48?style=for-the-badge&logo=laravel&logoColor=white)](https://filamentphp.com)
 [![Payment Gateway](https://img.shields.io/badge/Payment-Midtrans-003B87?style=for-the-badge&logo=credit-card&logoColor=white)](https://midtrans.com)
 
-**Ngekos** (Kost Booking) adalah platform marketplace modern berbasis web untuk pencarian dan pemesanan kos premium. Dirancang secara responsif dengan desain antarmuka (_UI_) modern menggunakan **Glassmorphism**, antarmuka ramah pengguna (_user-friendly_), serta dioptimalkan untuk perangkat seluler (_mobile-first_) menggunakan _native horizontal snap slider_.
+**Kost Booking** adalah platform marketplace modern berbasis web untuk pencarian dan pemesanan kos premium. Dirancang secara responsif dengan desain antarmuka (_UI_) modern menggunakan **Glassmorphism**, antarmuka ramah pengguna (_user-friendly_), serta dioptimalkan untuk perangkat seluler (_mobile-first_) menggunakan _native horizontal snap slider_.
 
 ---
 
