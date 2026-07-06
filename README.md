@@ -1,4 +1,4 @@
-# 🏠 Ngekos - Marketplace Kos Premium Terpercaya
+# 🏠 Kost Booking - Pemesanan Kos
 
 [![Laravel Version](https://img.shields.io/badge/Laravel-12.x-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
 [![PHP Version](https://img.shields.io/badge/PHP-8.2%2B-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://php.net)
